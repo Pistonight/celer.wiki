@@ -1,6 +1,4 @@
 ## Introduction
-**The new version is not yet release. It will be released on 04-28-2022. Do not make the changes to your doc until then.**
-
 For a more consistent styling and better support for adding new features in the future, we are rolling out a new version of the route script and deprecating the old version. If you see a deprecation warning in the app, follow this guide to make sure your route won't be broken by changes in the future.
 
 ## Changes
