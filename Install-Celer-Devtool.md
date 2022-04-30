@@ -12,6 +12,12 @@ iwr -useb https://celer.itntpiston.app/setup-windows.ps1 | iex
 5. The script will download the latest release and install it automatically. Restart powershell when it's done
 6. run `celer` to verify installation 
 
+**NOTE** If you see an error when you restart powershell about script execution is not allowed, execute the following command to change the execution policy
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+Restart powershell and now it should work
+
 #### Linux/Mac
 If you are installing to a location that needs root permission:
 ```shell
