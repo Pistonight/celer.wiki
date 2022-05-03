@@ -1,4 +1,4 @@
-## Introduction
+# Migrate from legacy route script (celer compiler)
 For a more consistent styling and better support for adding new features in the future, we are rolling out a new version of the route script and deprecating the old version. If you see a deprecation warning in the app, follow this guide to make sure your route won't be broken by changes in the future.
 
 ## Changes
