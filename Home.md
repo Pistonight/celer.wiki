@@ -12,3 +12,5 @@ The features include
 Essentially, celer allows router maintainer to make route changes without doing the boring book-keeping. If you are tired of updating hundreds of korok numbers when making changes, celer is for you.
 
 Also join the celer discord if you would like https://discord.gg/6t36Tp8sbc
+
+Navigate with the footer nav bar, or search for pages directly on the side bar
