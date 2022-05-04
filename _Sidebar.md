@@ -1,2 +1,1 @@
-Quick Links
-[Presets](https://celer.itntpiston.app/#/docs/presets)
+- ###### [Presets](https://celer.itntpiston.app/#/docs/presets)
