@@ -1,1 +1,1 @@
-[Home](https://github.com/iTNTPiston/celer/wiki/Home) | Installation | Tutorial | [Release](https://github.com/iTNTPiston/celer/releases) | Documentation | Misc
+[Home](https://github.com/iTNTPiston/celer/wiki/Home) | [Installation](https://github.com/iTNTPiston/celer/wiki/Installation) | Tutorial | [Release](https://github.com/iTNTPiston/celer/releases) | Documentation | Misc
