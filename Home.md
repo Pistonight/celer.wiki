@@ -1,6 +1,4 @@
 # Welcome to the Celer Wiki
-We are still in the progress of moving things here. If there's something missing, try looking for it in the [old documentation](https://github.com/iTNTPiston/celer/tree/main/packages/celer-user-docs)
-
 Celer is a route engine for BOTW with features designed to make it easier to maintain the route.
 
 The features include
