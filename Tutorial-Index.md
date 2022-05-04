@@ -1,3 +1,3 @@
 # List of Tutorial Pages
 
-- Export Splits
+- [Export Splits](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Export-Splits)
