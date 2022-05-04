@@ -1,3 +1,3 @@
-# List of documentation pages
+# List of Documentation Pages
 
-- TODO - Route Script (.celer) Specification
+- [Route Script (.celer) Specification](https://github.com/iTNTPiston/celer/wiki/Documentation:-Route-Script-(.celer)-Spec)
