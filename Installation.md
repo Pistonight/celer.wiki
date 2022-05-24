@@ -63,4 +63,4 @@ In this section, you will create a sample project with the devtool and load it i
 4. You should see the sample route
 
 # Next Steps
-You will learn how to make changes to the route files in the next sections
+You learned how to use the dev tool. Next, you can follow the [tutorials](https://github.com/iTNTPiston/celer/wiki/Tutorial-Index) to learn how to write the route document
