@@ -1,12 +1,13 @@
 # List of Tutorial Pages
 
 #### Intro
-- [Install Language Extension](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Install-Language-Extension)
+- [Install Language Extension](../Tutorial:-Install-Language-Extension)
 #### Write Route Docs
-- [Basics](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Writing-Route-Docs:-Basics)
-- [Route, Sections, Steps](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Writing-Route-Docs:-Route,-Section-and-Steps)
-- [Step Customization](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Writing-Route-Docs:-Step-Customization)
-- [Presets (Add Shrines, Koroks, etc)](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Writing-Route-Docs:-Adding-Pre-defined-Shrines,-Koroks,-Towers,-Memories,-etc)
-- [Typed String](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Writing-Route-Docs:-Typed-String-System)
+- [Basics](../Tutorial:-Writing-Route-Docs:-Basics)
+- [Route, Sections, Steps](../Tutorial:-Writing-Route-Docs:-Route,-Section-and-Steps)
+- [Step Customization](../Tutorial:-Writing-Route-Docs:-Step-Customization)
+- [Presets (Add Shrines, Koroks, etc)](../Tutorial:-Writing-Route-Docs:-Adding-Pre-defined-Shrines,-Koroks,-Towers,-Memories,-etc)
+- [Typed String](../Tutorial:-Writing-Route-Docs:-Typed-String-System)
+- [Modular Route](../Tutorial:-Writing-Route-Docs:-Modular-Route)
 #### Using Web App
-- [Export Splits](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Export-Splits)
+- [Export Splits](../Tutorial:-Export-Splits)
