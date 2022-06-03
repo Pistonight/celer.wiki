@@ -35,7 +35,7 @@ This renders into
 
 <img width="597" alt="image" src="https://user-images.githubusercontent.com/44533763/171960650-714b1663-14a3-455d-bbd0-0dd634152cd5.png">
 
-To write a customized step, put `:` after the step text, and put `<property>: <value>` pairs in each line after that. Note that properties need to be further indented after the step. In the example above, it overrides 3 properties of the step: `icon`, `comment` and `notes`. The properties can be in any order. To see a full list of properties, check out this tutorial (TODO)
+To write a customized step, put `:` after the step text, and put `<property>: <value>` pairs in each line after that. Note that properties need to be further indented after the step. In the example above, it overrides 3 properties of the step: `icon`, `comment` and `notes`. The properties can be in any order. To see a full list of properties, check out this [tutorial](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Writing-Route-Docs:-Step-Customization)
 
 **Note that the example custom step is inside a section.** Customized steps must be inside a section because the syntax is the same (See below)
 
