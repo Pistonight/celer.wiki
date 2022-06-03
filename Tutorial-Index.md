@@ -1,7 +1,7 @@
 # List of Tutorial Pages
 
 #### Intro
-- [Install Language Extension](../Tutorial:-Install-Language-Extension)
+- [Install Language Extension](./Tutorial:-Install-Language-Extension)
 #### Write Route Docs
 - [Basics](../Tutorial:-Writing-Route-Docs:-Basics)
 - [Route, Sections, Steps](../Tutorial:-Writing-Route-Docs:-Route,-Section-and-Steps)
