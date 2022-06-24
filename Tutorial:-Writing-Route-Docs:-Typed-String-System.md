@@ -45,17 +45,17 @@ While there are many ways to specify compass direction, celer uses `N`, `E`, `W`
 
 If the direction is in a compatible format, celer can convert between them automatically. For example, someone who prefers clock directions can choose to see the route doc with clock directions, even if the author originally wrote them in compass directions. **[WIP] This feature is still in development. Currently, the route doc just displays whatever the text is and you cannot convert between clock and compass directions**
 #### Hyperlinks
-The `link` type turns text into a clickable link. Example: `.link(google.com)`
+The `link` type turns text into a clickable link. Example: `.link(https://google.com)`. Note that the `https://` is important, otherwise celer will treat it as a relative URL.
 
 You can also specify the text that would show up by putting it inside `[]`, like this
 ```
-.link([Tutorial Here]youtube.com/what-ever-your-video-link-is)
+.link([Tutorial Here]https://youtube.com/what-ever-your-video-link-is)
 ```
 This will show up as "Tutorial Here" in the doc, and takes the user to the link when they click on it
 
 If your url contains parenthese, i.e `(` or `)`. They need to be escaped because they are tokens for the typed string system. You can surround the whole url with `.(` and `..)`. This is very rare so you usually don't need to worry about it.
 ```
-.link([Weird Link].(my-url.com/has-a-(-in-the-link..))
+.link([Weird Link].(https://my-url.com/has-a-(-in-the-link..))
 ```
 
 #### Variables
