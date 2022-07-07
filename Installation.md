@@ -3,6 +3,8 @@ Celer has 2 parts - a web app (UI) to view the route docs, and a client program 
 - If you are viewing routes, you don't need to install anything. 
 - If you are making routes, you need to install the Celer Devtool below
 
+You can also install optional components, outlined in the end of this guide
+
 # Install Celer Devtool
 Celer Devtool is a native program that loads route files from you computer and sends them to the web app for preview
 
@@ -61,6 +63,13 @@ In this section, you will create a sample project with the devtool and load it i
 
 3. Open the url in your browser https://celer.itntpiston.app/#/dev
 4. You should see the sample route
+
+# Optional Components
+The devtool is really all you need to get started. If you would like however, here are some extra features you can install
+
+- If you use VSCode: https://github.com/iTNTPiston/celer/wiki/Tutorial:-Install-Language-Extension
+
+(there's only 1 optional component at this point)
 
 # Next Steps
 You learned how to use the dev tool. Next, you can follow the [tutorials](https://github.com/iTNTPiston/celer/wiki/Tutorial-Index) to learn how to write the route document
