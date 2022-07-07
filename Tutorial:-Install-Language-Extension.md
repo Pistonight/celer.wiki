@@ -3,7 +3,7 @@ Celer language extension provides syntax highlighting and auto completion to mak
 ## VS Code
 #### Install/Update
 
-1. Download `celer.vsix` from the latest release
+1. Download `celer.vsix` from the [latest release](https://github.com/iTNTPiston/celer/releases)
 2. Run `code --install-extension <path_to_vsix file>` from command line
    - If you prefer to install from UI, go to the `Extensions` section from side bar within VS Code, Click on the 3 dots near the top of the side panel (`Views and More Actions...`), and choose `Install from VSIX...`
 
