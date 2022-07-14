@@ -29,7 +29,7 @@ Restart powershell and now it should work
 #### Linux/Mac
 If you are installing to a location that needs root permission:
 ```shell
-sudo su -c "bash <(curl -s https://celer.itntpiston.app/setup.sh)" root
+sudo bash -c "$(curl -fsSL https://celer.itntpiston.app/setup.sh)"
 ```
 Otherwise:
 ```shell
