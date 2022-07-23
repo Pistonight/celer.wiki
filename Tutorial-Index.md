@@ -11,3 +11,5 @@
 - [Modular Route](./Tutorial:-Writing-Route-Docs:-Modular-Route)
 #### Using Web App
 - [Export Splits](./Tutorial:-Export-Splits)
+#### Other
+- [Cloning others' route](./%5BTutorial%5D%5BOther%5D-Make-copies-of-other's-route-and-make-changes)
