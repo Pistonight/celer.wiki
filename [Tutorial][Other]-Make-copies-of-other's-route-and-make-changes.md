@@ -14,6 +14,28 @@ https://github.com/<name>/<repo>
 Example: if the url is https://celer.itntpiston.app/#/gh/iTNTPiston/as3, then the route source is at https://github.com/iTNTPiston/as3.
 If this doesn't work, you need to contact the author(s) of the route to provide you with their source.
 
+## Creating a link to a particular version of the route
+Sometimes route maintainers make updates to the route frequently and the route doc may become unstable for people to learn. You can create a link to a "freezed" version of the route by referencing a particular commit. This guide will show how to create a link to the latest version (i.e. commit)
+
+1. Go to the repo (example: https://github.com/iTNTPiston/as3)
+2. Click on "X commits" shown in the red box below. This will take you to the commit history
+<img width="697" alt="image" src="https://user-images.githubusercontent.com/44533763/183716733-0cf84d96-6c6d-4849-93e6-6ac6c761e58d.png">
+
+3. Click on "Copy full SHA" on the latest (first) commit. You can also click the ones below for previous versions
+<img width="935" alt="image" src="https://user-images.githubusercontent.com/44533763/183717448-ba6c49ec-d8da-4d2c-8855-d36ffe4edbec.png">
+
+4. This will copy something like this `2c592f159f63fe5717f8ed835b448ea1948ae918`, which is called the **hash** of the commit
+5. Now all you need to do is add the hash to the end of the route URL like this:
+
+```
+https://celer.itntpiston.app/#/gh/<name>/<repo>/<hash>
+```
+Example: https://celer.itntpiston.app/#/gh/iTNTPiston/as3/fae07406e8dac0923c90b162c5a730930c549484
+
+**Note: sometimes a route URL already has a branch specified like `#/gh/<name>/<repo>/<branch>`. In that case, you need to replace `<branch>` with the hash you copied**
+
+
+
 ## Creating a Copy/Fork
 *This section explains how to clone/fork a repo. If you are already familar with Git/GitHub, you can skip this section*
 
