@@ -10,7 +10,7 @@ Celer Devtool is a native program that loads route files from you computer and s
 
 ## Install/Update with Setup Script (Recommended)
 #### Windows
-1. Open Powershell as Administrator [click here if you don't know how](https://www.google.com/search?q=how+to+open+powershell+as+administrator&rlz=1C1VDKB_enUS959US959&oq=how+to+open+powershell+as+administrator&aqs=chrome..69i57.4261j0j7&sourceid=chrome&ie=UTF-8)
+1. Open Powershell **as Administrator** [click here if you don't know how](https://www.google.com/search?q=how+to+open+powershell+as+administrator&rlz=1C1VDKB_enUS959US959&oq=how+to+open+powershell+as+administrator&aqs=chrome..69i57.4261j0j7&sourceid=chrome&ie=UTF-8)
 2. Copy and paste this command into powershell and run 
 ```powershell
 iwr -useb https://celer.itntpiston.app/setup-windows.ps1 | iex
