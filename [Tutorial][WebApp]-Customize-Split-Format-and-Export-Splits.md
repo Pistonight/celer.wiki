@@ -1,4 +1,4 @@
-[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [WebApp](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BWebApp%5D-List-of-Pages#) / Customize Split Format and Export Splits
+###### [Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [WebApp](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BWebApp%5D-List-of-Pages#) / Customize Split Format and Export Splits
 
 ## Introduction
 Export splits has been an experimental feature for a long time, and it's finally here. With this feature, you will no longer need to copy the splits from your notes to Livesplit - the web app does it for you with one click!

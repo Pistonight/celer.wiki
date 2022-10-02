@@ -1,4 +1,4 @@
-[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Route, Sections, and Steps
+###### [Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Route, Sections, and Steps
 
 The `_route` section in your celer files defines the route. As an example:
 ```yaml
@@ -64,5 +64,5 @@ Notice the error caused by having a custom step outside of a section. The engine
 
 <hr/>
 
-Previous: [Basics](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Basics#)
+###### Previous: [Basics](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Basics#)
  | Next: [Presets for Shrines, Koroks, etc](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Presets-for-Shrines%2C-Koroks%2C-etc#)

@@ -1,4 +1,4 @@
-[Home](https://github.com/iTNTPiston/celer/wiki/) / [Documentation](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-List-of-Pages#) / Route Script Spec (.celer)
+###### [Home](https://github.com/iTNTPiston/celer/wiki/) / [Documentation](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-List-of-Pages#) / Route Script Spec (.celer)
 
 
 This documentation covers the schema of the celer route object and must be up-to-date with the code
@@ -23,4 +23,4 @@ The `_config` property defines customizations that apply to the whole doc. All o
 
 <hr/>
 
-Next: [Typed String](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-Typed-String#)
+###### Next: [Typed String](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-Typed-String#)

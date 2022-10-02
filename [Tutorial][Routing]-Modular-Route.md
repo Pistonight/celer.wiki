@@ -1,4 +1,4 @@
-[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Modular Route
+###### [Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Modular Route
 
 If your route gets large, you may want to split it to multiple sections, or even multiple files or directories for better organization and maintainability. The devtool will bundle the files together and generate 1 single `bundle.json` for distribution.
 
@@ -123,4 +123,4 @@ You will see the message when loading the bundle using the engine. The error mes
 
 <hr/>
 
-Previous: [Typed String System](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Typed-String-System#)
+###### Previous: [Typed String System](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Typed-String-System#)

@@ -1,4 +1,4 @@
-[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Presets for Shrines, Koroks, etc
+###### [Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Presets for Shrines, Koroks, etc
 
 This tutorial is about presets. Presets are pre-defined steps that you can reuse.
 
@@ -42,5 +42,5 @@ To see what presets are available: https://celer.itntpiston.app/#/docs/presets
 
 <hr/>
 
-Previous: [Route, Sections, and Steps](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Route%2C-Sections%2C-and-Steps#)
+###### Previous: [Route, Sections, and Steps](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Route%2C-Sections%2C-and-Steps#)
  | Next: [Step Customization](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#)

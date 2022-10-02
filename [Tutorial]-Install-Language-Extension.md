@@ -16,4 +16,4 @@ To uninstall, run `code --uninstall-extension itntpiston.celer` or uninstall fro
 
 <hr/>
 
-###### Next: [Routing/order.](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#)
+###### Next: [Subcategory: Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#)
