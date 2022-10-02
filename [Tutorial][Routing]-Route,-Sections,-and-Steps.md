@@ -64,5 +64,4 @@ Notice the error caused by having a custom step outside of a section. The engine
 
 <hr/>
 
-###### Previous: [Basics](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Basics#)
- | Next: [Presets for Shrines, Koroks, etc](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Presets-for-Shrines%2C-Koroks%2C-etc#)
+###### Previous: [Basics](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Basics#) | Next: [Presets for Shrines, Koroks, etc](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Presets-for-Shrines%2C-Koroks%2C-etc#)

@@ -75,5 +75,4 @@ This will either be `GALE 1-2` or `GALE 2-3` depending on how many gales you hav
 
 <hr/>
 
-###### Previous: [Step Customization](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#)
- | Next: [Modular Route](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Modular-Route#)
+###### Previous: [Step Customization](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#) | Next: [Modular Route](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Modular-Route#)

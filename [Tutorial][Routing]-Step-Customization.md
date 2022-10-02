@@ -66,5 +66,4 @@ The `coord` property is actually a short hand for `movements`. If both are set, 
 
 <hr/>
 
-###### Previous: [Presets for Shrines, Koroks, etc](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Presets-for-Shrines%2C-Koroks%2C-etc#)
- | Next: [Typed String System](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Typed-String-System#)
+###### Previous: [Presets for Shrines, Koroks, etc](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Presets-for-Shrines%2C-Koroks%2C-etc#) | Next: [Typed String System](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Typed-String-System#)

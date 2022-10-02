@@ -42,5 +42,4 @@ To see what presets are available: https://celer.itntpiston.app/#/docs/presets
 
 <hr/>
 
-###### Previous: [Route, Sections, and Steps](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Route%2C-Sections%2C-and-Steps#)
- | Next: [Step Customization](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#)
+###### Previous: [Route, Sections, and Steps](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Route%2C-Sections%2C-and-Steps#) | Next: [Step Customization](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#)
