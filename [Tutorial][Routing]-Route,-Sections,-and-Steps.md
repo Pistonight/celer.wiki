@@ -1,3 +1,5 @@
+[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Route, Sections, and Steps
+
 The `_route` section in your celer files defines the route. As an example:
 ```yaml
 _route: 
@@ -11,7 +13,7 @@ _route:
 ```
 This route renders to
 
-<img width="599" alt="image" src="https://user-images.githubusercontent.com/44533763/171959672-c5dd6536-dade-4a48-8950-1d40e61de9d4.png">
+![Example Image](https://raw.githubusercontent.com/iTNTPiston/celer/main/packages/celer-wiki/src/Tutorial/Routing/./RouteExample1.png)
 
 # Steps
 `Step` is the technical term for lines in the doc. Each line in the route doc correspond to a step in the route files. In the example above, it has 5 steps: `first step`, `Get the sword`, `Get the shield`, `Do some quests` and `Kill the boss`. We will look into what `Sections` are but don't worry about them right now.
@@ -19,7 +21,7 @@ This route renders to
 There are 2 types of steps - **Simple Steps** and **Extended (Customized) Steps**
 
 ## Simple Steps
-All of the steps in the example above is are simple steps. They are basically plain-text, although you can format them with [Typed String](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Writing-Route-Docs:-Typed-String-System)
+All of the steps in the example above is are simple steps. They are basically plain-text, although you can format them with [Typed String](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Typed-String-System#)
 
 ## Extended (Customized) Steps
 You can make the route doc richer by using extended, or customized steps. For example:
@@ -33,9 +35,9 @@ _route:
 ```
 This renders into 
 
-<img width="597" alt="image" src="https://user-images.githubusercontent.com/44533763/171960650-714b1663-14a3-455d-bbd0-0dd634152cd5.png">
+![Extended Route Example](https://raw.githubusercontent.com/iTNTPiston/celer/main/packages/celer-wiki/src/Tutorial/Routing/./RouteExample2.png)
 
-To write a customized step, put `:` after the step text, and put `<property>: <value>` pairs in each line after that. Note that properties need to be further indented after the step. In the example above, it overrides 3 properties of the step: `icon`, `comment` and `notes`. The properties can be in any order. To see a full list of properties, check out this [tutorial](https://github.com/iTNTPiston/celer/wiki/Tutorial:-Writing-Route-Docs:-Step-Customization)
+To write a customized step, put `:` after the step text, and put `<property>: <value>` pairs in each line after that. Note that properties need to be further indented after the step. In the example above, it overrides 3 properties of the step: `icon`, `comment` and `notes`. The properties can be in any order. To see a full list of properties, check out [this page](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#)
 
 **Note that the example custom step is inside a section.** Customized steps must be inside a section because the syntax is the same (See below)
 
@@ -55,6 +57,12 @@ _route:
 ```
 This renders into 
 
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/44533763/171961653-b1a94a95-f916-4d28-903c-be377f651317.png">
+![Route Example](https://raw.githubusercontent.com/iTNTPiston/celer/main/packages/celer-wiki/src/Tutorial/Routing/./RouteExample3.png)
 
 Notice the error caused by having a custom step outside of a section. The engine interprets it as a section, so the syntax inside is invalid
+
+
+<hr/>
+
+Previous: [Basics](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Basics#)
+ | Next: [Presets for Shrines, Koroks, etc](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Presets-for-Shrines%2C-Koroks%2C-etc#)

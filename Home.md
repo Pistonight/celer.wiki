@@ -13,7 +13,10 @@ Essentially, celer allows router maintainer to make route changes without doing 
 
 Also join the celer discord if you would like https://discord.gg/6t36Tp8sbc
 
-You can navigate with the footer nav bar, or search for pages directly on the side bar
-- [Installation](https://github.com/iTNTPiston/celer/wiki/Installation): Read this first to get started
-- [Tutorial](https://github.com/iTNTPiston/celer/wiki/Tutorial-Index): These are for users to learn how to write route docs and use the web app
+This wiki is built with easy navigation. You can also see a full list of pages on the side bar and search there.
+
+To get started, check out these pages
+
+- [Installation](https://github.com/iTNTPiston/celer/wiki/Installation#): Download and install celer devtool and other components
+- [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#): These are for users to learn how to write route docs and use the web app
 - [Documentation](https://github.com/iTNTPiston/celer/wiki/Documentation-Index): These are for developers

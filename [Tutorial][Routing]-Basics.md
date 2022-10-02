@@ -1,3 +1,5 @@
+[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Basics
+
 To make a route doc with celer, you write the route in text documents in YAML format with celer-specific syntax. Celer will then process the documents and render a nice route doc for you
 # YAML
 YAML is a language designed to present structured data in a human-readable format. If you are not familiar with YAML, I found [this blog post](http://thomasloven.com/blog/2018/08/YAML-For-Nonprogrammers/) to help
@@ -14,12 +16,12 @@ _project:
   url: something.something.else
 
 _route:
-  - Section 1:
-    - Get the sword
-    - Get the shield
-    - Do some quests
-  - Section 2:
-    - Kill the boss
+- Section 1:
+  - Get the sword
+  - Get the shield
+  - Do some quests
+- Section 2:
+  - Kill the boss
 ```
 #### Project Section
 The `_project` section of `main.celer` defines the metadata of the route doc, such as name, authors, version, etc.
@@ -36,5 +38,23 @@ Currently, only `name` is visible in the website. However, the full metadata wil
 #### Route Section
 The `_route` section defines the route itself. We will go in depth about what you can do in this section in another tutorial.
 
-#### Config Section (WIP)
-The `_config` section defines some custom properties for the route doc. *TODO*
+#### Config Section
+The `_config` section defines some custom properties for the route doc.
+
+An example is below
+```yaml
+_config:
+  split-format:
+    Shrine: "{{%03 Shrine}} {{_}}"
+    Korok: "{{Korok}} {{_}}"
+```
+
+And here's a table of all available configs and the specs (currently only one, but more to come)
+|Config|Description|
+|-|-|
+|`split-format`|Customize split format for individual split types. Details see [here](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BWebApp%5D-Customize-Split-Format-and-Export-Splits#)
+
+
+<hr/>
+
+Next: [Route, Sections, and Steps](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Route%2C-Sections%2C-and-Steps#)

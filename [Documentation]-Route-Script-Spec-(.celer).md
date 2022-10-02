@@ -1,4 +1,5 @@
-working in progress. see the [old documentation](https://github.com/iTNTPiston/celer/tree/main/packages/celer-user-docs)
+[Home](https://github.com/iTNTPiston/celer/wiki/) / [Documentation](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-List-of-Pages#) / Route Script Spec (.celer)
+
 
 This documentation covers the schema of the celer route object and must be up-to-date with the code
 # Route Object as JSON
@@ -19,3 +20,7 @@ The `_config` property defines customizations that apply to the whole doc. All o
 #### `split-format`
 
 *TODO*
+
+<hr/>
+
+Next: [Typed String](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-Typed-String#)

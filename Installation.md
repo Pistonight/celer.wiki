@@ -59,7 +59,7 @@ In this section, you will create a sample project with the devtool and load it i
 
 1. In the terminal, run `celer dev`
 2. You should see something like this
-<img width="391" alt="image" src="https://user-images.githubusercontent.com/44533763/166515299-3cb3ca46-25ed-4a76-a12d-8a4a88f47983.png">
+![install script](https://raw.githubusercontent.com/iTNTPiston/celer/main/packages/celer-wiki/src/./InstallScript.png)
 
 3. Open the url in your browser https://celer.itntpiston.app/#/dev
 4. You should see the sample route
@@ -67,9 +67,9 @@ In this section, you will create a sample project with the devtool and load it i
 # Optional Components
 The devtool is really all you need to get started. If you would like however, here are some extra features you can install
 
-- If you use VSCode: https://github.com/iTNTPiston/celer/wiki/Tutorial:-Install-Language-Extension
+- [Language Extensions](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-Install-Language-Extension#): Enable syntax highlighting and auto completion when write routes. Currently only for VS Code
 
 (there's only 1 optional component at this point)
 
 # Next Steps
-You learned how to use the dev tool. Next, you can follow the [tutorials](https://github.com/iTNTPiston/celer/wiki/Tutorial-Index) to learn how to write the route document
+You learned how to use the dev tool. Next, you can follow the [tutorials](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) to learn how to write the route document

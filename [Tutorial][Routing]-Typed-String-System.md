@@ -1,3 +1,5 @@
+[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Typed String System
+
 This tutorial discusses how to use Typed String to style/annotate the route doc
 # What are Typed Strings
 As the name suggests, Typed Strings are strings (text) with type. Celer uses this system to colorize the document. Some typed strings provide additional functionality, like variables, furies/gales, etc.
@@ -69,3 +71,9 @@ For example, `Korok` is an internal variable contains the number of korok splits
   gale: 2
 ```
 This will either be `GALE 1-2` or `GALE 2-3` depending on how many gales you have at that point. If you don't have enough gales, the engine will give an error.
+
+
+<hr/>
+
+Previous: [Step Customization](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#)
+ | Next: [Modular Route](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Modular-Route#)

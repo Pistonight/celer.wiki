@@ -1,11 +1,12 @@
-Applies to web app version: `>= 4.0.0`
+[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [WebApp](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BWebApp%5D-List-of-Pages#) / Customize Split Format and Export Splits
+
 ## Introduction
 Export splits has been an experimental feature for a long time, and it's finally here. With this feature, you will no longer need to copy the splits from your notes to Livesplit - the web app does it for you with one click!
 
 ## Download Splits
 Open any route doc. To download the splits for that route, click on `Options` and select `Download Splits (.lss)`
 
-![image](https://user-images.githubusercontent.com/44533763/166849338-57baf2f9-5f7e-4804-88c6-d60fe0aac86f.png)
+![Download Splits Menu](https://raw.githubusercontent.com/iTNTPiston/celer/main/packages/celer-wiki/src/Tutorial/WebApp/./DownloadSplitsMenu.png)
 
 A `.lss` file will then be downloaded by your browser
 
@@ -48,12 +49,12 @@ To configure splitting on each type, go to `Options` > `Split Settings...` and c
 
 **Note that `Other` correspond to `UserDefined` split type**
 
-![image](https://user-images.githubusercontent.com/44533763/166849366-8def24d9-5b85-484a-910e-1bfeeb965bd8.png)
+![Split Setting Menu](https://raw.githubusercontent.com/iTNTPiston/celer/main/packages/celer-wiki/src/Tutorial/WebApp/./SplitSettingMenu.png)
 
 ## Subsplits
 Subsplits are supported but off by default. To enable subsplits, go to `Options` > `Split Settings...` and select `Subsplits: Off`. It should now show `Subsplits: On`
 
-![image](https://user-images.githubusercontent.com/44533763/166849375-85137776-a783-46df-8380-5441c8178536.png)
+![Subsplit Menu](https://raw.githubusercontent.com/iTNTPiston/celer/main/packages/celer-wiki/src/Tutorial/WebApp/./SubsplitMenu.png)
 
 When subsplits are enabled, the last split in each section will become the last split of the section (even if there are steps after that split point in the section)
 

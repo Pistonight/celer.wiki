@@ -1,3 +1,5 @@
+[Home](https://github.com/iTNTPiston/celer/wiki/) / [Documentation](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-List-of-Pages#) / Typed String
+
 This documentation is for the grammar and implementation of the Typed String System
 
 # Grammar
@@ -28,3 +30,7 @@ For example, `.item(some item)` will be tokenized into `[".", "item", "(", "some
 
 # TypedString object
 See https://github.com/iTNTPiston/celer/blob/main/packages/celer-web-app/src/core/compiler/text/TypedString.ts
+
+<hr/>
+
+Previous: [Route Script Spec (.celer)](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-Route-Script-Spec-%28.celer%29#)
