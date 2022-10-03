@@ -66,6 +66,7 @@ You can make changes to the `.celer` files you downloaded. After you save the ch
 
 Follow the [tutorials for writing route docs](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) to see how celer syntax works
 
+
 <hr/>
 
 ###### Previous: [Subcategory: WebApp](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BWebApp%5D-List-of-Pages#)

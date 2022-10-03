@@ -21,6 +21,7 @@ The `_config` property defines customizations that apply to the whole doc. All o
 
 *TODO*
 
+
 <hr/>
 
 ###### Next: [Typed String](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-Typed-String#)
