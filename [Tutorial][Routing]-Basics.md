@@ -1,4 +1,4 @@
-###### [Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Basics
+**[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Basics**
 
 To make a route doc with celer, you write the route in text documents in YAML format with celer-specific syntax. Celer will then process the documents and render a nice route doc for you
 # YAML
@@ -57,4 +57,4 @@ And here's a table of all available configs and the specs (currently only one, b
 
 <hr/>
 
-###### Next: [Route, Sections, and Steps](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Route%2C-Sections%2C-and-Steps#)
+**Next: [Route, Sections, and Steps](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Route%2C-Sections%2C-and-Steps#)**

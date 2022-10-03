@@ -1,4 +1,4 @@
-###### [Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / Install Language Extension
+**[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / Install Language Extension**
 
 Celer language extension provides syntax highlighting and auto completion to make writing routes easier. Currently, it's only available for VS Code
 
@@ -17,4 +17,4 @@ To uninstall, run `code --uninstall-extension itntpiston.celer` or uninstall fro
 
 <hr/>
 
-###### Next: [Subcategory: Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#)
+**Next: [Subcategory: Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#)**

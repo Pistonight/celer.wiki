@@ -1,4 +1,4 @@
-###### [Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / Make Copy or Changes to Others' Route
+**[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / Make Copy or Changes to Others' Route**
 
 This tutorial will guide you through how to use the GitHub web interface to clone someone else's published route. You don't need programming knowledge to do this, but you do need to know the syntax for celer to make changes. Please check out the other [tutorials](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#)
 
@@ -69,4 +69,4 @@ Follow the [tutorials for writing route docs](https://github.com/iTNTPiston/cele
 
 <hr/>
 
-###### Previous: [Subcategory: WebApp](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BWebApp%5D-List-of-Pages#)
+**Previous: [Subcategory: WebApp](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BWebApp%5D-List-of-Pages#)**

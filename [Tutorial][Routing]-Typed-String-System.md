@@ -1,4 +1,4 @@
-###### [Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Typed String System
+**[Home](https://github.com/iTNTPiston/celer/wiki/) / [Tutorial](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D-List-of-Pages#) / [Routing](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-List-of-Pages#) / Typed String System**
 
 This tutorial discusses how to use Typed String to style/annotate the route doc
 # What are Typed Strings
@@ -75,4 +75,4 @@ This will either be `GALE 1-2` or `GALE 2-3` depending on how many gales you hav
 
 <hr/>
 
-###### Previous: [Step Customization](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#) | Next: [Modular Route](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Modular-Route#)
+**Previous: [Step Customization](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#) | Next: [Modular Route](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Modular-Route#)**
