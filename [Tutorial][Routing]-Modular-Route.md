@@ -16,7 +16,7 @@ MySection:
 # The devtool will bundle it into:
 
 Route: # route object
-  - Section 1: 
+  - Section 1:
     - step 1
     - step 2
     # ...
@@ -24,7 +24,7 @@ Route: # route object
 You can also have multiple nested modules
 ```yaml
 _route: # route object
-  - Section 1: 
+  - Section 1:
     - __use__ split 1
     - __use__ split 2
     # ...
@@ -40,7 +40,7 @@ split 2:
 # The devtool will bundle it into:
 
 _route: # route object
-  - Section 1: 
+  - Section 1:
     - do this
     - do that
     - get this
@@ -52,21 +52,21 @@ _route: # route object
 This also supports reusing modules
 ```yaml
 _route: # route object
-  - Section 1: 
+  - Section 1:
     - __use__ Monument
     - do something else
     - __use__ Monument
     - do something else
     # ...
 
-Monument: 
+Monument:
   .loc(Monument):
     notes: ONLY MASH B
 # ...
 # The devtool will bundle it into:
 
 _route: # route object
-  - Section 1: 
+  - Section 1:
     - .loc(Monument):
         notes: ONLY MASH B
     - do something else
@@ -82,7 +82,7 @@ You can also split up the route into multiple files.
 ```yaml
 # file: main.celer
 _route: # route object
-  - Section 1: 
+  - Section 1:
     - __use__ split 1
     - __use__ split 2
     # ...
@@ -105,7 +105,7 @@ The devtool will recursively load all `.celer` files in the directory. Note that
 The devtool does have circular dependency protection
 ```yaml
 _route:
-  - Section 1: 
+  - Section 1:
     - __use__ A
     # ...
 
@@ -123,4 +123,4 @@ You will see the message when loading the bundle using the engine. The error mes
 
 <hr/>
 
-**Previous: [Typed String System](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Typed-String-System#)**
+**Previous: [Typed String System](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Typed-String-System#) | Next: [Engine Config](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Engine-Config#)**

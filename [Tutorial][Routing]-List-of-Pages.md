@@ -6,3 +6,4 @@
 4. [Step Customization](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Step-Customization#)
 5. [Typed String System](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Typed-String-System#)
 6. [Modular Route](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Modular-Route#)
+7. [Engine Config](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Engine-Config#)
