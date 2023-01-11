@@ -34,4 +34,4 @@ See https://github.com/iTNTPiston/celer/blob/main/packages/celer-web-app/src/cor
 
 <hr/>
 
-**Previous: [Route Script Spec (.celer)](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-Route-Script-Spec-%28.celer%29#)**
+**Previous: [Route Script Spec (.celer)](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D-Route-Script-Spec-%28.celer%29#) | Next: [Subcategory: Git](https://github.com/iTNTPiston/celer/wiki/%5BDocumentation%5D%5BGit%5D-List-of-Pages#)**
