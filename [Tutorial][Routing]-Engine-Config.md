@@ -38,4 +38,4 @@ Note that you can also suppress individual error instances using `suppress` at a
 
 <hr/>
 
-**Previous: [Modular Route](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Modular-Route#)**
+**Previous: [Custom Icons](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Custom-Icons#)**

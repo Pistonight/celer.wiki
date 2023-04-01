@@ -54,6 +54,7 @@ And here's a table of all available configs and the specs
 |-|-|
 |`split-format`|Customize split format for individual split types. Details see [here](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BWebApp%5D-Customize-Split-Format-and-Export-Splits#)
 |`engine`|Engine configuration. Details see [here](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Engine-Config#)
+|`icons`|Icon configuration. Details see [here](https://github.com/iTNTPiston/celer/wiki/%5BTutorial%5D%5BRouting%5D-Custom-Icons#)
 
 
 <hr/>
